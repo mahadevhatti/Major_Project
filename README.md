@@ -126,13 +126,7 @@ This project is for educational and research purposes.
 
 ## 👨‍💻 Author
 
-[Your Name] - Computer Science Student
-
-## 📞 Contact
-
-- **Email**: [your.email@example.com]
-- **LinkedIn**: [your-linkedin-profile]
-- **GitHub**: [your-github-profile]
+[Mahadev Hatti] - Computer Science Student
 
 ---
 
