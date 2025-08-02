@@ -126,7 +126,7 @@ This project is for educational and research purposes.
 
 ## 👨‍💻 Author
 
-[Mahadev Hatti] - Computer Science Student
+Mahadev Hatti - Computer Science Student
 
 ---
 
